@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  monitor:
+    build: .
+    container_name: site_checker_app
+    restart: always
+    environment:
+      - SITES=https://github.com, https://google.com, https://python.org
+      - INTERVAL=30
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    container_name: site_checker_db
+    ports:
+      - "6379:6379"
+    restart: always
