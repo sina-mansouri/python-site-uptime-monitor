@@ -113,6 +113,12 @@ python-site-uptime-monitor/
 
 ## 📄 License
 
+---
+## 👤 Author
+
+**Sina Mansouri**
+GitHub: [@sina-mansouri](https://github.com/sina-mansouri)
+
 This project is licensed under the **MIT License**. See the [LICENSE](./LICENSE) file for details.
 
 
